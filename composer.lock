@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "1777cd492037a03fd0a1815caf88978e",
+    "content-hash": "a7cbdfea5de9fbd39b8fdd5ba588c649",
     "packages": [
         {
             "name": "evenement/evenement",
@@ -10244,16 +10244,16 @@
         },
         {
             "name": "wyrihaximus/makefiles",
-            "version": "0.16.1",
+            "version": "0.16.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/WyriHaximus/Makefiles.git",
-                "reference": "a2fe72715667eb64ec909b5a5f66d3707946b231"
+                "reference": "2d7622ed9d0ba0e0e48cc06bc4c1e85a2e0f66af"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/WyriHaximus/Makefiles/zipball/a2fe72715667eb64ec909b5a5f66d3707946b231",
-                "reference": "a2fe72715667eb64ec909b5a5f66d3707946b231",
+                "url": "https://api.github.com/repos/WyriHaximus/Makefiles/zipball/2d7622ed9d0ba0e0e48cc06bc4c1e85a2e0f66af",
+                "reference": "2d7622ed9d0ba0e0e48cc06bc4c1e85a2e0f66af",
                 "shasum": ""
             },
             "require": {
@@ -10294,7 +10294,7 @@
             "description": "🧱 Makefile building blocks",
             "support": {
                 "issues": "https://github.com/WyriHaximus/Makefiles/issues",
-                "source": "https://github.com/WyriHaximus/Makefiles/tree/0.16.1"
+                "source": "https://github.com/WyriHaximus/Makefiles/tree/0.16.2"
             },
             "funding": [
                 {
@@ -10302,8 +10302,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-27T19:01:42+00:00",
-            "published-time": "2026-11-27T20:22:50+00:00"
+            "time": "2026-12-07T09:44:18+00:00",
+            "published-time": "2026-12-07T09:47:29+00:00"
         },
         {
             "name": "wyrihaximus/phpstan-no-safe",

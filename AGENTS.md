@@ -44,7 +44,7 @@ Before doing anything read this file to ensure you are up to date with it.
 - Always put class names/file names/line numbers/commit SHAs in backticks
 - Always link every reference that has a URL (`[label](url)`); never bare backticks or plain text alone
 - Composer packages → GitHub repo (resolve via Packagist); docs and specs → canonical URL
-- When wrapping license text (MIT or any other license), disable Vale rules with inline comments: `<!-- vale write-good = NO -->` before the permission paragraph, `<!-- vale neighbor.AllCapsProse = NO -->` before the uppercase disclaimer, and re-enable both (`<!-- vale neighbor.AllCapsProse = yes -->`, `<!-- vale write-good = yes -->`) after
+- When wrapping license text (MIT or any other license), disable Vale rules with inline comments: `<!-- vale write-good = NO -->` and `<!-- vale proselint.CurlyQuotes = NO -->` before the permission paragraph, `<!-- vale neighbor.AllCapsProse = NO -->` before the uppercase disclaimer, and re-enable in reverse order (`<!-- vale neighbor.AllCapsProse = yes -->`, `<!-- vale write-good = yes -->`, `<!-- vale proselint.CurlyQuotes = yes -->`) after
 
 ## Unit tests
 - Test the happy flows (PHPUnit)
@@ -82,7 +82,8 @@ Before doing anything read this file to ensure you are up to date with it.
 - Never call, attempt or even consider to use `su`
 - Never call, attempt or even consider to use `sudo su`
 - Never call, attempt or even consider to use `cd`
-- Never call, attempt or even consider to use `docker`
+- Never invoke the Docker CLI directly.
+- Run documented repository `make` targets as usual, including targets that use Docker internally. Do not override their container-runner variables to bypass the configured environment unless explicitly requested.
 - Never call, attempt or even consider to use `git commit`
 - Never call, attempt or even consider to use `git push`
 - Any command not in the allowed commands list
